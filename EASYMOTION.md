@@ -16,7 +16,7 @@ map &lt;Leader&gt;&lt;Leader&gt;k &lt;Plug&gt;(easymotion-k)
 <p>快捷键: <code>&lt;leader&gt;&lt;leader&gt;j</code>和<code>&lt;leader&gt;&lt;leader&gt;k</code>(即<code>\\j</code>和<code>\\k</code>)</p>
 <p>助记: <code>hjkl</code>不解释</p>
 <p>演示:</p>
-<p><img alt="easy_motion_lines.gif" src="/imgs/vim/easy_motion_lines.gif"/></p>
+<p><img alt="easy_motion_lines.gif" src="http://www.wklken.me/imgs/vim/easy_motion_lines.gif"/></p>
 <h2 id="yong-fa-4-xing-nei-tiao-zhuan-hl">用法4: 行内跳转(hl)</h2>
 <p>配置</p>
 <div class="monokai"><pre><span></span>map &lt;Leader&gt;&lt;leader&gt;h &lt;Plug&gt;(easymotion-linebackward)
