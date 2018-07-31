@@ -4,16 +4,16 @@
 <p>演示:</p>
 <p><img alt="easy_motion_base.gif" src="http://www.wklken.me/imgs/vim/easy_motion_base.gif"/></p>
 <h2 id="yong-fa-2-sou-suo-tiao-zhuan-s">用法2: 搜索跳转(s)</h2>
-<p>快捷键<code>&lt;leader&gt;&lt;leader&gt;s</code>(即<code>,,s</code>), 然后输入要搜索的字母, 这个跳转是双向的</p>
+<p>快捷键<code>&lt;leader&gt;&lt;leader&gt;s</code>(即<code>\\s</code>), 然后输入要搜索的字母, 这个跳转是双向的</p>
 <p>助记: <code>search</code></p>
 <p>演示:</p>
-<p><img alt="easy_motion_search.gif" src="/imgs/vim/easy_motion_search.gif"/></p>
+<p><img alt="easy_motion_search.gif" src="http://www.wklken.me/imgs/vim/easy_motion_search.gif"/></p>
 <h2 id="yong-fa-3-xing-ji-tiao-zhuan-jk">用法3: 行级跳转(jk)</h2>
 <p>配置</p>
 <div class="monokai"><pre><span></span>map &lt;Leader&gt;&lt;Leader&gt;j &lt;Plug&gt;(easymotion-j)
 map &lt;Leader&gt;&lt;Leader&gt;k &lt;Plug&gt;(easymotion-k)
 </pre></div>
-<p>快捷键: <code>&lt;leader&gt;&lt;leader&gt;j</code>和<code>&lt;leader&gt;&lt;leader&gt;k</code>(即<code>,,j</code>和<code>,,k</code>)</p>
+<p>快捷键: <code>&lt;leader&gt;&lt;leader&gt;j</code>和<code>&lt;leader&gt;&lt;leader&gt;k</code>(即<code>\\j</code>和<code>\\k</code>)</p>
 <p>助记: <code>hjkl</code>不解释</p>
 <p>演示:</p>
 <p><img alt="easy_motion_lines.gif" src="/imgs/vim/easy_motion_lines.gif"/></p>
@@ -22,7 +22,7 @@ map &lt;Leader&gt;&lt;Leader&gt;k &lt;Plug&gt;(easymotion-k)
 <div class="monokai"><pre><span></span>map &lt;Leader&gt;&lt;leader&gt;h &lt;Plug&gt;(easymotion-linebackward)
 map &lt;Leader&gt;&lt;leader&gt;l &lt;Plug&gt;(easymotion-lineforward)
 </pre></div>
-<p>快捷键<code>&lt;leader&gt;&lt;leader&gt;h</code>和<code>&lt;leader&gt;&lt;leader&gt;l</code>(即<code>,,h</code>和<code>,,l</code>)</p>
+<p>快捷键<code>&lt;leader&gt;&lt;leader&gt;h</code>和<code>&lt;leader&gt;&lt;leader&gt;l</code>(即<code>\\h</code>和<code>\\l</code>)</p>
 <p>助记: <code>hjkl</code>不解释</p>
 <p><img alt="easy_motion_inline.gif" src="/imgs/vim/easy_motion_inline.gif"/></p>
 <h2 id="yong-fa-5-zhong-fu-shang-yi-ci-dong-zuo">用法5: 重复上一次动作(.)</h2>
