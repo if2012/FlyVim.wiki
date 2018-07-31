@@ -3,39 +3,39 @@
 <h3 id="shi-yong">使用</h3>
 <p>注意(括号, 左括号会加空格, 右括号不会)</p>
 <p>示例:</p>
-<div class="monokai"><pre><span></span># 替换: cs"'
+<div class="monokai"><pre><span></span>\# 替换: cs"'
 "Hello world!" -&gt; 'Hello world!'
 
 \# 替换-标签(t=tag): cst"
-<a>abc<span></a>  -&gt; "abc"
+<span class="nt">&lt;a&gt;</span>abc<span class="nt">&lt;/a&gt;</span>  -&gt; "abc"
 
 cst<span class="nt">&lt;html&gt;</span>
 <span class="nt">&lt;a&gt;</span>abc<span class="nt">&lt;/a&gt;</span>  -&gt; <span class="nt">&lt;html&gt;</span>abc<span class="nt">&lt;/html&gt;</span>
 
-# 删除: ds"
+\# 删除: ds"
 "Hello world!" -&gt; Hello world!
 
-# 添加(ys=you surround): ysiw"
+\# 添加(ys=you surround): ysiw"
 Hello -&gt; "Hello"
 
-# 添加: csw"
+\# 添加: csw"
 Hello -&gt; "Hello"
 
 # 添加-整行: yss"
 Hello world -&gt; "Hello world"
 
-# ySS"
+\# ySS"
 Hello world -&gt;
 "
     hello world
 "
 
-# 添加-两个词: veeS"
+\# 添加-两个词: veeS"
 hello world -&gt; "hello world"
 
-# 添加-当前到行尾: ys$"
+\# 添加-当前到行尾: ys$"
 
-# 左符号/右符号 =&gt; 带不带空格
+\# 左符号/右符号 =&gt; 带不带空格
 cs([
 (hello) -&gt; [ hello ]
 
