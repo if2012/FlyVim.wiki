@@ -31,7 +31,7 @@ map &lt;Leader&gt;&lt;leader&gt;l &lt;Plug&gt;(easymotion-lineforward)
 </pre></div>
 <p>快捷键<code>&lt;leader&gt;&lt;leader&gt;.</code></p>
 <p>助记: 同<code>repeat</code>插件....</p>
-<p><img alt="easy_motion_repeat.gif" src="/imgs/vim/easy_motion_repeat.gif"/></p>
+<p><img alt="easy_motion_repeat.gif" src="http://www.wklken.me/imgs/vim/easy_motion_repeat.gif"/></p>
 <hr/>
 <h2 id="zui-zhong-pei-zhi">最终配置</h2>
 <div class="monokai"><pre><span></span>Bundle 'Lokaltog/vim-easymotion'
