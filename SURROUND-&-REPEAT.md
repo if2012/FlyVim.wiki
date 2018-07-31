@@ -7,7 +7,7 @@
 "Hello world!" -&gt; 'Hello world!'
 
 # 替换-标签(t=tag): cst"
-<span class="nt">&lt;a&gt;</span>abc<span class="nt">&lt;/a&gt;</span>  -&gt; "abc"
+<a>abc<span></a>  -&gt; "abc"
 
 cst<span class="nt">&lt;html&gt;</span>
 <span class="nt">&lt;a&gt;</span>abc<span class="nt">&lt;/a&gt;</span>  -&gt; <span class="nt">&lt;html&gt;</span>abc<span class="nt">&lt;/html&gt;</span>
