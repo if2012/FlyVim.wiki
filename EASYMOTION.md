@@ -24,7 +24,7 @@ map &lt;Leader&gt;&lt;leader&gt;l &lt;Plug&gt;(easymotion-lineforward)
 </pre></div>
 <p>快捷键<code>&lt;leader&gt;&lt;leader&gt;h</code>和<code>&lt;leader&gt;&lt;leader&gt;l</code>(即<code>\\h</code>和<code>\\l</code>)</p>
 <p>助记: <code>hjkl</code>不解释</p>
-<p><img alt="easy_motion_inline.gif" src="/imgs/vim/easy_motion_inline.gif"/></p>
+<p><img alt="easy_motion_inline.gif" src="http://www.wklken.me/imgs/vim/easy_motion_inline.gif"/></p>
 <h2 id="yong-fa-5-zhong-fu-shang-yi-ci-dong-zuo">用法5: 重复上一次动作(.)</h2>
 <p>配置</p>
 <div class="monokai"><pre><span></span>map &lt;Leader&gt;&lt;leader&gt;. &lt;Plug&gt;(easymotion-repeat)
