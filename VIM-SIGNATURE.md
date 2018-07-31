@@ -8,4 +8,4 @@
 
 m&lt;space&gt;    去除所有标签
 </pre></div>
-<p><img alt="signature.gif" src="/imgs/vim/signature.gif"/></p>
+<p><img alt="signature.gif" src="http://www.wklken.me/imgs/vim/signature.gif"/></p>
