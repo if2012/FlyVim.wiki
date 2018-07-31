@@ -6,7 +6,7 @@
 <div class="monokai"><pre><span></span># 替换: cs"'
 "Hello world!" -&gt; 'Hello world!'
 
-# 替换-标签(t=tag): cst"
+\# 替换-标签(t=tag): cst"
 <a>abc<span></a>  -&gt; "abc"
 
 cst<span class="nt">&lt;html&gt;</span>
