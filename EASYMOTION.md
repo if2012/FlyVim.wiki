@@ -38,8 +38,6 @@ map &lt;Leader&gt;&lt;leader&gt;l &lt;Plug&gt;(easymotion-lineforward)
 let g:EasyMotion_smartcase = 1
 "let g:EasyMotion_startofline = 0 " keep cursor colum when JK motion
 map &lt;Leader&gt;&lt;leader&gt;h &lt;Plug&gt;(easymotion-linebackward)
-map &lt;Leader&gt;&lt;Leader&gt;j &lt;Plug&gt;(easymotion-j)
-map &lt;Leader&gt;&lt;Leader&gt;k &lt;Plug&gt;(easymotion-k)
 map &lt;Leader&gt;&lt;leader&gt;l &lt;Plug&gt;(easymotion-lineforward)
 " 重复上一次操作, 类似repeat插件, 很强大
 map &lt;Leader&gt;&lt;leader&gt;. &lt;Plug&gt;(easymotion-repeat)
