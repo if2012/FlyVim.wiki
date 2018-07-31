@@ -3,7 +3,7 @@
 <h3 id="shi-yong">使用</h3>
 <p>注意(括号, 左括号会加空格, 右括号不会)</p>
 <p>示例:</p>
-<div class="monokai"><pre><span></span>\# 替换: cs"'
+<div class="monokai"><pre><span></span># 替换: cs"'
 "Hello world!" -&gt; 'Hello world!'
 
 \# 替换-标签(t=tag): cst"
