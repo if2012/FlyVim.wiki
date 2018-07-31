@@ -2,8 +2,7 @@
 <p>快捷键<code>&lt;leader&gt;&lt;leader&gt;w</code>(即<code>\\w</code>)和<code>&lt;leader&gt;&lt;leader&gt;b</code>(即<code>\\b</code>)</p>
 <p>助记: <code>word</code> and <code>back</code></p>
 <p>演示:</p>
-<p><img alt="easy_motion_base.gif" src="/imgs/vim/easy_motion_base.gif"/></p>
-<p>easy_motion_base.gif</p>
+<p><img alt="easy_motion_base.gif" src="http://www.wklken.me/imgs/vim/easy_motion_base.gif"/></p>
 <h2 id="yong-fa-2-sou-suo-tiao-zhuan-s">用法2: 搜索跳转(s)</h2>
 <p>快捷键<code>&lt;leader&gt;&lt;leader&gt;s</code>(即<code>,,s</code>), 然后输入要搜索的字母, 这个跳转是双向的</p>
 <p>助记: <code>search</code></p>
