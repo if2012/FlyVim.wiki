@@ -5,11 +5,11 @@
 <p>示例:</p>
 <div class="monokai"><pre><span></span># 替换: cs"'
 "Hello world!" -&gt; 'Hello world!'
-
-
+</p>
 \# 替换-标签(t=tag): cst"
 <span class="nt">&lt;a&gt;</span>abc<span class="nt">&lt;/a&gt;</span>  -&gt; "abc"
 cst<span class="nt">&lt;html&gt;</span>
+
 <span class="nt">&lt;a&gt;</span>abc<span class="nt">&lt;/a&gt;</span>  -&gt; <span class="nt">&lt;html&gt;</span>abc<span class="nt">&lt;/html&gt;</span>
 
 \# 删除: ds"
