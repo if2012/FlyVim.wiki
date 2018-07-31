@@ -1,5 +1,5 @@
 <h2 id="yong-fa-1-tiao-zhuan-dao-dang-qian-guang-biao-qian-hou-de-wei-zhi-wb">用法1: 跳转到当前光标前后的位置(w/b)</h2>
-<p>快捷键<code>&lt;leader&gt;&lt;leader&gt;w</code>(即<code>,,w</code>)和<code>&lt;leader&gt;&lt;leader&gt;b</code>(即<code>,,b</code>)</p>
+<p>快捷键<code>&lt;leader&gt;&lt;leader&gt;w</code>(即<code>\\w</code>)和<code>&lt;leader&gt;&lt;leader&gt;b</code>(即<code>\\b</code>)</p>
 <p>助记: <code>word</code> and <code>back</code></p>
 <p>演示:</p>
 <p><img alt="easy_motion_base.gif" src="/imgs/vim/easy_motion_base.gif"/></p>
