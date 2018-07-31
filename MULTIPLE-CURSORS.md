@@ -1,6 +1,6 @@
 <h2 id="shi-yong">使用</h2>
 <p>默认快捷键</p>
-<div class="monokai"><pre><span></span>ctrl+m 选中一个
+<div class="monokai"><pre><span></span>ctrl+l 选中一个
 ctrl+g 放弃一个, 回到上一个
 ctrl+x 跳过当前选中, 选中下一个
 esc    退出
