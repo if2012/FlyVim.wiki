@@ -1,1 +1,1 @@
-quickrun 、vim-ctrlspace、自动关闭最后一个窗口
+quickrun 、vim-ctrlspace、自动关闭最后一个窗口、[editorconfig](https://github.com/editorconfig/editorconfig-vim)
