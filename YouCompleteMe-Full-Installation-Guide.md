@@ -1,7 +1,7 @@
 <p><strong>安装YCM之前最好重新安装VIM:</strong></p>
 <p>1.卸载VIM</p>
-<div><pre>sudo apt-get remove vim vim-runtime gvim
-sudo apt-get remove vim-tiny vim-common vim-gui-common vim-nox</pre></div>
+<div><pre>sudo apt remove vim vim-runtime gvim
+sudo apt remove vim-tiny vim-common vim-gui-common vim-nox</pre></div>
 <p>2.安装VIM</p>
 <p>如果你用的不是vim 8.1，请确保下面的 <code>VIMRUNTIMEDIR</code> 变量正确，如果编译过，请先 <code>make distclean</code></p>
 <div><pre><span>cd</span> <span>~</span>
