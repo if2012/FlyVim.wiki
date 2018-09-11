@@ -3,12 +3,10 @@
 <div><pre>sudo apt remove vim vim-runtime gvim
 sudo apt remove vim-tiny vim-common vim-gui-common vim-nox</pre></div>
 <p>2.安装依赖</p>
-```
-sudo apt install libncurses5-dev libgnome2-dev libgnomeui-dev \
+<div><pre>sudo apt install libncurses5-dev libgnome2-dev libgnomeui-dev \
 libgtk2.0-dev libatk1.0-dev libbonoboui2-dev \
 libcairo2-dev libx11-dev libxpm-dev libxt-dev python-dev \
-python3-dev ruby-dev lua5.1 liblua5.1-dev libperl-dev git
-```
+python3-dev ruby-dev lua5.1 liblua5.1-dev libperl-dev git</pre></div>
 <p>3.安装VIM</p>
 <p>如果你用的不是vim 8.1，请确保下面的 <code>VIMRUNTIMEDIR</code> 变量正确，如果编译过，请先 <code>make distclean</code></p>
 <div><pre><span>cd</span> <span>~</span>
