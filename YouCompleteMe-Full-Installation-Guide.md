@@ -34,6 +34,7 @@ mkdir ycm_build
 <span>cd</span> ycm_build/
 cmake -G <span><span>"</span>Unix Makefiles<span>"</span></span> -DPATH_TO_LLVM_ROOT=<span>~</span>/ycm_temp/llvm_root_dir -DUSE_PYTHON2=OFF <span>.</span>  <span>~</span>/.vim/bundle/YouCompleteMe/third_party/ycmd/cpp
 or cmake -G <span><span>"</span>Unix Makefiles<span>"</span></span> -DEXTERNAL_LIBCLANG_PATH=/usr/local/lib/libclang.so -DUSE_PYTHON2=OFF <span>.</span>  <span>~</span>/.vim/bundle/YouCompleteMe/third_party/ycmd/cpp/
+or cmake -G <span><span>"</span>Unix Makefiles<span>"</span></span> -DUSE_SYSTEM_LIBCLANG=ON -DUSE_PYTHON2=OFF <span>.</span>  <span>~</span>/.vim/bundle/YouCompleteMe/third_party/ycmd/cpp/
 cmake --build <span>.</span> --target ycm_core --config Release</pre></div>
 <p>4.安装regex模块（可选）</p>
 <div><pre><span>cd</span> <span>~</span>
