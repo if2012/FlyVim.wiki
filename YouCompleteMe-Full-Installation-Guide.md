@@ -15,6 +15,8 @@ git clone https://github.com/vim/vim.git
 ./configure --with-features=huge --enable-multibyte --enable-rubyinterp=yes --enable-python3interp=yes --with-python3-config-dir=/usr/local/lib/python3.6/config-3.6m-x86_64-linux-gnu --enable-perlinterp=yes --enable-luainterp=yes --enable-gui=gtk2 --enable-cscope --prefix=/usr/local
 make VIMRUNTIMEDIR=/usr/local/share/vim/vim81
 sudo checkinstall</pre></div>
+<p><strong>安装FlyVim</strong></p>
+<p><a href="https://github.com/starifly/FlyVim#install" rel="nofollow">https://github.com/starifly/FlyVim#install</a></p>
 <p><strong>安装YCM（请确保cmake、clang已经安装，如果缺少其它系统组件请自行安装）:</strong></p>
 <p>1.获取YCM</p>
 <div><pre><span>cd</span> <span>~</span>/.vim/bundle
