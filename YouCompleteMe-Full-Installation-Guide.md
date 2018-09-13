@@ -6,7 +6,7 @@ sudo apt remove vim-tiny vim-common vim-gui-common vim-nox</pre></div>
 <div><pre>sudo apt install libncurses5-dev libgnome2-dev libgnomeui-dev \
 libgtk2.0-dev libatk1.0-dev libbonoboui2-dev \
 libcairo2-dev libx11-dev libxpm-dev libxt-dev python-dev \
-python3-dev ruby-dev lua5.1 liblua5.1-dev libperl-dev git</pre></div>
+python3-dev ruby-dev lua5.1 liblua5.1-dev libperl-dev git curl</pre></div>
 <p>3.安装VIM</p>
 <p>如果你用的不是vim 8.1，请确保下面的 <code>VIMRUNTIMEDIR</code> 变量正确，如果编译过，请先 <code>make distclean</code></p>
 <div><pre><span>cd</span> <span>~</span>
@@ -15,7 +15,7 @@ git clone https://github.com/vim/vim.git
 ./configure --with-features=huge --enable-multibyte --enable-rubyinterp=yes --enable-python3interp=yes --with-python3-config-dir=/usr/local/lib/python3.6/config-3.6m-x86_64-linux-gnu --enable-perlinterp=yes --enable-luainterp=yes --enable-gui=gtk2 --enable-cscope --prefix=/usr/local
 make VIMRUNTIMEDIR=/usr/local/share/vim/vim81
 sudo checkinstall</pre></div>
-<p><strong>安装YCM（如果缺少其它系统组件请自行安装）:</strong></p>
+<p><strong>安装YCM（请确保cmake、clang已经安装，如果缺少其它系统组件请自行安装）:</strong></p>
 <p>1.获取YCM</p>
 <div><pre><span>cd</span> <span>~</span>/.vim/bundle
 git clone --recursive https://github.com/Valloric/YouCompleteMe.git
