@@ -27,7 +27,7 @@ git submodule update --init --recursive</pre></div>
 <p>从 <a href="http://llvm.org/releases/download.html" rel="nofollow">http://llvm.org/releases/download.html</a> 下载对应系统的clang（已经编译好的Pre-Built Binaries）
 解压到 <code>~/ycm_temp/llvm_root_dir</code> 文件夹</p>
 <div><pre><span>cd</span> <span>~</span>
-mkdir -p /ycm_temp/llvm_root_dir
+mkdir -p ycm_temp/llvm_root_dir
 <span>cd</span> ycm_temp/llvm_root_dir
 sudo cp -r <span>*</span> /usr/local</pre></div>
 <p>3.安装YCM</p>
