@@ -23,7 +23,7 @@ sudo checkinstall</pre></div>
 git clone --recursive https://github.com/Valloric/YouCompleteMe.git
 <span>cd</span> <span>~</span>/.vim/bundle/YouCompleteMe
 git submodule update --init --recursive</pre></div>
-<p>2.下载clang</p>
+<p>2.下载clang（7.0以上版本）</p>
 <p>从 <a href="http://llvm.org/releases/download.html" rel="nofollow">http://llvm.org/releases/download.html</a> 下载对应系统的clang（已经编译好的Pre-Built Binaries）
 解压到 <code>~/ycm_temp/llvm_root_dir</code> 文件夹</p>
 <div><pre><span>cd</span> <span>~</span>
