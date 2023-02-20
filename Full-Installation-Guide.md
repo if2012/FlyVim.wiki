@@ -17,7 +17,7 @@ make VIMRUNTIMEDIR=/usr/local/share/vim/vim81
 sudo checkinstall</pre></div>
 <p><strong>安装FlyVim（请确保curl已经安装）</strong></p>
 <p><a href="https://github.com/starifly/FlyVim#install" rel="nofollow">https://github.com/starifly/FlyVim#install</a></p>
-<p><strong>安装YCM（请确保cmake、clang已经安装，如果缺少其它系统组件请自行安装）:</strong></p>
+<p><strong>安装YCM -- 已替换为coc.nvim（请确保cmake、clang已经安装，如果缺少其它系统组件请自行安装）:</strong></p>
 <p>1.获取YCM</p>
 <div><pre><span>cd</span> <span>~</span>/.vim/bundle
 git clone --recursive https://github.com/Valloric/YouCompleteMe.git
@@ -44,3 +44,11 @@ mkdir regex_build
 <span>cd</span> regex_build
 cmake -G <span><span>"</span>Unix Makefiles<span>"</span></span> <span>.</span> <span>~</span>/.vim/bundle/YouCompleteMe/third_party/ycmd/third_party/cregex
 cmake --build <span>.</span> --target _regex --config Release</pre></div>
+<p><strong>安装coc.nvim</strong></p>
+<p>1.安装依赖</p>
+<div><pre>
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+apt-get install -y nodejs
+npm i --registry https://registry.npm.taobao.org install -g yarn
+npm config set registry https://registry.npm.taobao.org
+</pre></div>
