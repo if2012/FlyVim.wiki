@@ -47,7 +47,7 @@ cmake --build <span>.</span> --target _regex --config Release</pre></div>
 <p><strong>安装coc.nvim</strong></p>
 <p>1.安装依赖</p>
 <div><pre>
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
 apt-get install -y nodejs
 npm i --registry https://registry.npm.taobao.org install -g yarn
 npm config set registry https://registry.npm.taobao.org
